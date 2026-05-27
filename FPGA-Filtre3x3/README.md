@@ -1,4 +1,4 @@
-# 🖼️ Filtre 3×3 sur image N&B — FPGA DE1-SoC / 3×3 Filter on Grayscale Image
+#  Filtre 3×3 sur image N&B — FPGA DE1-SoC / 3×3 Filter on Grayscale Image
 
 <p align="center">
   <img src="docs/lcd_result.jpeg" width="600" alt="Résultat LCD / LCD Result"/>
@@ -241,6 +241,6 @@ The speedup is limited by Avalon bus latency: 11 transactions per pixel (9 pixel
 ---
 
 <p align="center">
-  Projet réalisé dans le cadre du cours IE.2409 — ISEP 2026<br/>
+  Projet réalisé Par Ivan Simo dans le cadre du cours IE.2409 — ISEP 2026<br/>
   Project carried out as part of course IE.2409 — ISEP 2026
 </p>
